@@ -56,6 +56,6 @@ Técnico Superior en DAW, formándome en ciberseguridad.
 
 ## 📈 Ahora mismo
 
-- 🐳 Resolviendo máquinas en DockerLabs y documentándolas en mis [writeups](https://github.com/PedroG-Dev/writeups)
+- 🐳 Resolviendo máquinas y documentándolas en mis [writeups](https://github.com/PedroG-Dev/writeups)
 - 🎯 Completando rutas de TryHackMe
-- 🔐 Practicando hacking web en PortSwigger Web Security Academy
+- 🔐 Preparando certificaciones
