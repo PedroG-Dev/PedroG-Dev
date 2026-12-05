@@ -1,16 +1,35 @@
-### Hi there 👋
+# Hola, soy Pedro González 👋
 
-<!--
-**PedroG-Dev/PedroG-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ciberseguridad con base de desarrollador.**
+Técnico Superior en DAW, formandome en ciberseguridad.
 
-Here are some ideas to get you started:
+📍 Alicante, España · 💼 / desarrollo / ciberseguridad · 🌐 Disponible en remoto
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+· [Writeups](https://github.com/PedroG-Dev/writeups) · 
+
+---
+
+## 🛡️ Ciberseguridad
+
+| Proyecto | Qué es |
+| --- | --- |
+| [writeups](https://github.com/PedroG-Dev/writeups) | Resoluciones de máquinas|
+
+## 💻 Desarrollo web
+
+| Proyecto | Tecnologías |
+| --- | --- |
+| [proyecto-daw-1](https://github.com/PedroG-Dev/vocabulario-app) | [Vite, React, TypeScript] |
+
+
+## 🧰 Herramientas
+
+**Seguridad:** Burp Suite · OWASP ZAP · Nmap · Wireshark · Semgrep · Wazuh
+**Desarrollo:** [JavaScript · PHP · Java · SQL · HTML/CSS] · Git · Docker · GitHub Actions
+**Sistemas:** Linux · Windows · Redes TCP/IP
+
+## 📈 Ahora mismo
+
+- 🎯 Ruta [SOC Level 1 / Web Fundamentals] en TryHackMe
+- 🐳 Practicando máquinas en DockerLabs
+- 🔐 Preparando certificaciones
