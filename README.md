@@ -25,7 +25,7 @@ Técnico Superior en DAW, formándome en ciberseguridad.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
-| [vocabulario-app](https://github.com/PedroG-Dev/vocabulario-app) | Describe aquí en una línea qué hace la app | React · Vite · TypeScript |
+| [vocabulario-app](https://github.com/PedroG-Dev/vocabulario-app) | Web para practicar vocabulario con el sistema Leitner | React · Vite · TypeScript |
 
 ## 🧰 Tecnologías
 
