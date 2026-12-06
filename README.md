@@ -26,6 +26,7 @@ Técnico Superior en DAW, formándome en ciberseguridad.
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
 | [vocabulario-app](https://github.com/PedroG-Dev/vocabulario-app) | Web para practicar vocabulario con el sistema Leitner | React · Vite · TypeScript |
+| [cornicione](https://github.com/PedroG-Dev/cornicione) | Calculadora de ingredientes y tiempos de preparación para masa de pizza napolitana | React · Vite · TypeScript |
 
 ## 🧰 Tecnologías
 
